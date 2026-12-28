@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./drayy-2-0.svg?v=1" alt="drayy 2.0 pixel art banner" width="100%" />
+</p>
+
+
 # Drayple Task Manager
 
 A desktop task manager built with Python, a WebEngine-based UI (`splash.html` + `qwebchannel.js`), SQLite (`database.py`), and PyInstaller packaging (`build_exe.py`, `Drayple Tasks.spec`)[cite: 3].
